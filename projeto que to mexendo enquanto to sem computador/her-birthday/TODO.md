@@ -1,0 +1,8 @@
+- [x] Remove stroke lines from drawText method in Seed class to fix disappearing issue
+- [x] Create Sparkle class similar to Bloom, drawing small circles in white and two pink tones
+- [x] Add initSparkle, createSparkle, addSparkle, removeSparkle methods to Tree class
+- [x] Modify flower method to create and flower sparkles along with blooms
+- [x] Modify jump method to handle jumping sparkles
+- [x] Integrate initSparkle into Tree constructor
+- [x] Change Bloom color generation to gray, blue, and different pink
+- [x] Test by opening index.html
